@@ -1,0 +1,27 @@
+Pete Bersani website: how to put it online
+
+The website is finished. There is nothing to design or code. Pete already owns the web address.
+
+PUT IT ONLINE (about 10 minutes, using Netlify, which has a free plan)
+1. Go to app.netlify.com/drop and drag this whole folder onto the page.
+2. When it asks, make a free account with Pete's email so the site stays up.
+3. Open Domain management, choose to add a domain you already own, and type petebersani.com. If it offers to use Netlify DNS or change nameservers, choose external DNS instead. (The domain is with Cloudflare, which keeps its own nameservers.)
+4. Log in to dash.cloudflare.com with Pete's account, click petebersani.com, then DNS, then Records. Add the two records Netlify shows you:
+   - one for petebersani.com (the name is @)
+   - one for www, which points to the Netlify address ending in .netlify.app
+   Set both to "DNS only" (gray cloud, not orange).
+5. Back in Netlify, wait for it to verify the domain and turn on HTTPS. It usually takes minutes, but can take up to a day.
+
+TURN ON THE CONTACT FORM (please don't skip this)
+1. In Netlify, open Forms and turn on form detection.
+2. Upload the folder again under Deploys, so Netlify finds the form. It is called "contact".
+3. In the form notification settings, add an email notification to petebersani@gmail.com.
+4. Test it: fill in the form on the live site and press "Send it". It should say "Thank you! Your message was sent." Then check that the email reached Pete. Look in spam too.
+
+IF YOU USE A DIFFERENT HOST
+Upload everything here, and keep the "images" folder next to the pages. index.html is the home page. The form still works: it opens the visitor's own email app with the message filled in.
+
+GOOD TO KNOW
+- Fonts (Fraunces and Inter) load from Google Fonts.
+- Please keep the wording, photo crops, and section order as they are.
+- To change something later, upload the new folder the same way.
